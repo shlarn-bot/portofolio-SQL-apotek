@@ -1,0 +1,8 @@
+kode_sku,nama_obat,nama_kategori,wajib_resep,stok_awal,total_masuk,total_keluar,stok_akhir,batas_stok_minimal,harga_satuan,tanggal_kedaluwarsa
+APT-001,Paracetamol 500mg Strip,Obat Bebas & Analgesik,0,150,60,95,115,60,8500.0,2027-08-15
+APT-002,Amoxicillin 500mg Strip,Antibiotik & Resep,1,70,0,40,30,35,14500.0,2027-04-30
+APT-003,Vitamin C 1000mg Botol,Vitamin & Suplemen,0,45,20,0,65,20,42000.0,2027-11-20
+APT-004,Masker Medis 3-Ply Box,Alat Kesehatan & BHP,0,30,0,12,18,25,28000.0,2028-06-01
+APT-005,Antasida Doen Tablet Strip,Obat Bebas & Analgesik,0,90,0,58,32,40,7000.0,2027-02-18
+APT-006,Alcohol Swab Box (100s),Alat Kesehatan & BHP,0,18,0,6,12,15,24000.0,2027-09-10
+APT-007,Cetirizine 10mg Strip,Obat Bebas & Analgesik,0,55,0,34,21,25,11000.0,2027-01-25
